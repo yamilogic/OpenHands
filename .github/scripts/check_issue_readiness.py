@@ -37,6 +37,8 @@ from pathlib import Path
 
 from markdown_sections import find_headings
 
+import utils.transport
+import utils.session
 BUG_LABEL = "bug"
 ENHANCEMENT_LABEL = "enhancement"
 
